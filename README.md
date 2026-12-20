@@ -1,7 +1,7 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=130&section=header&text=Rakeen%20Aria%20Alireza&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=45"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2ea043&height=130&section=header&text=Rakeen%20Aria%20Alireza&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=45"/>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&height=28&lines=Fullstack+Developer;Aspiring+AI+Engineer;Computer+Vision+%26+AI+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=2f81f7&center=true&vCenter=true&width=600&height=28&lines=Fullstack+Developer;Aspiring+AI+Engineer;Computer+Vision+%26+AI+Enthusiast" alt="Typing SVG" />
   </a>
   <p>
     Bridging fullstack web engineering with practical Computer Vision and AI workflows.
