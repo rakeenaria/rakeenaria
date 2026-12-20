@@ -32,6 +32,3 @@
     <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/rakeenaria/rakeenaria/output/pacman-contribution-graph.svg">
   </picture>
 </div>
-
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2ea043&height=100&section=footer"/>
