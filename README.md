@@ -62,8 +62,8 @@
 ---
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=rakeenaria&show_icons=true&theme=transparent&title_color=2ea043&icon_color=2ea043&text_color=8b949e&hide_border=true" />
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakeenaria&layout=compact&theme=transparent&title_color=2ea043&icon_color=2ea043&text_color=8b949e&hide_border=true" />
+  <img height="160em" src="https://streak-stats.demolab.com?user=rakeenaria&theme=transparent&hide_border=true&ring=2ea043&fire=2ea043&currStreakLabel=2ea043&currStreakNum=2ea043&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
 </div>
 
 <br><br>
