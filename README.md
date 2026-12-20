@@ -58,7 +58,7 @@
   </table>
 </div>
 
-## Stats
+---
 
 <div align="center">
   <img height="160em" src="https://github-readme-stats.vercel.app/api?username=rakeenaria&show_icons=true&theme=transparent&title_color=2ea043&icon_color=2ea043&text_color=8b949e&hide_border=true" />
