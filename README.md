@@ -1,7 +1,7 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2ea043&height=130&section=header&text=Rakeen%20Aria%20Alireza&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=45"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=130&section=header&text=Rakeen%20Aria%20Alireza&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=45"/>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=2EA043&center=true&vCenter=true&width=600&height=28&lines=Fullstack+Developer;Aspiring+AI+Engineer;Computer+Vision+%26+AI+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&height=28&lines=Fullstack+Developer;Aspiring+AI+Engineer;Computer+Vision+%26+AI+Enthusiast" alt="Typing SVG" />
   </a>
   <p>
     Bridging fullstack web engineering with practical Computer Vision and AI workflows.
@@ -19,8 +19,8 @@
 ---
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakeenaria&layout=compact&theme=transparent&title_color=2ea043&icon_color=2ea043&text_color=8b949e&hide_border=true" />
-  <img height="160em" src="https://streak-stats.demolab.com?user=rakeenaria&theme=transparent&hide_border=true&ring=2ea043&fire=2ea043&currStreakLabel=2ea043&currStreakNum=2ea043&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakeenaria&layout=compact&theme=transparent&title_color=2f81f7&icon_color=2f81f7&text_color=8b949e&hide_border=true" />
+  <img height="160em" src="https://streak-stats.demolab.com?user=rakeenaria&theme=transparent&hide_border=true&ring=2f81f7&fire=f97316&currStreakLabel=2f81f7&currStreakNum=2f81f7&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
 </div>
 
 <br><br>
