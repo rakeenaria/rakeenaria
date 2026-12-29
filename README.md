@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/342aa732-a273-4c68-bfcf-7db93d80c512">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/f348c6f4-fc3c-40b4-b525-ba10efb5bbf7">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/1e745421-3365-471c-a958-6ad54883d77c">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e1c3c3f3-af0f-4054-94d9-5341e0e12cf6">
   <img width="100%" alt="Header Banner" src="https://github.com/user-attachments/assets/342aa732-a273-4c68-bfcf-7db93d80c512">
 </picture>
 
