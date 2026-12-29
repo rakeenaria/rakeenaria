@@ -1,4 +1,8 @@
-<img width="1500" height="376" alt="Frame 1571" src="https://github.com/user-attachments/assets/74085a91-f655-49e8-bd54-6fa177823c68" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/342aa732-a273-4c68-bfcf-7db93d80c512">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/f348c6f4-fc3c-40b4-b525-ba10efb5bbf7">
+  <img width="100%" alt="Header Banner" src="https://github.com/user-attachments/assets/342aa732-a273-4c68-bfcf-7db93d80c512">
+</picture>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
