@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=ff5e00&center=true&vCenter=true&width=600&height=28&lines=Fullstack+Developer;Aspiring+AI+Engineer;Computer+Vision+%26+AI+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=ff5e00&center=true&vCenter=true&width=600&height=28&lines=Fullstack+Developer;Computer+Vision+%26+AI+Enthusiast" alt="Typing SVG" />
   </a>
   <p>
     Bridging fullstack web engineering with practical Computer Vision and AI workflows.
