@@ -24,8 +24,11 @@
 <img width="100%" src="./divider2.svg" alt="divider" />
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakeenaria&layout=compact&theme=transparent&title_color=2f81f7&icon_color=2f81f7&text_color=8b949e&hide_border=true" />
-  <img height="160em" src="https://streak-stats.demolab.com?user=rakeenaria&theme=transparent&hide_border=true&ring=2f81f7&fire=f97316&currStreakLabel=2f81f7&currStreakNum=2f81f7&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rakeenaria&theme=transparent&hide_border=true&ring=ffffff&fire=f97316&currStreakLabel=ffffff&currStreakNum=f97316&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="GitHub Streak">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=rakeenaria&theme=transparent&hide_border=true&ring=000000&fire=f97316&currStreakLabel=000000&currStreakNum=f97316&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="GitHub Streak">
+  <img height="100%" alt="Header Banner" src="https://github.com/user-attachments/assets/342aa732-a273-4c68-bfcf-7db93d80c512">
+</picture>
 </div>
 
 
