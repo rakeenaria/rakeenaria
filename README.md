@@ -13,10 +13,13 @@
   </p>
 
   <p align="center">
-    <a href="https://linkedin.com/in/rakeenarya"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=ff5e00" alt="LinkedIn"/></a>
-    <a href="https://huggingface.co/rakeenarya"><img src="https://img.shields.io/badge/Hugging%20Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=ff5e00" alt="Hugging Face"/></a>
-    <a href="https://instagram.com/rakeenarya"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=ff5e00" alt="Instagram"/></a>
-    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rakeenariaalireza5@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ff5e00" alt="Email"/></a>
+    <a href="https://linkedin.com/in/rakeenarya"><img width="48" height="48" src="https://github.com/user-attachments/assets/acad3d62-39f2-4e58-bf7c-e0e2b5da3074" alt="LinkedIn" /></a>
+    &nbsp;&nbsp;
+    <a href="https://huggingface.co/rakeenarya"><img width="48" height="48" src="https://github.com/user-attachments/assets/c7ab384a-1886-4815-9c13-f361651e622d" alt="Hugging Face" /></a>
+    &nbsp;&nbsp;
+    <a href="https://instagram.com/rakeenarya"><img width="48" height="48" src="https://github.com/user-attachments/assets/7c27a20f-74fb-41ca-b2d8-3bc5a3dd4934" alt="Instagram" /></a>
+    &nbsp;&nbsp;
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rakeenariaalireza5@gmail.com"><img width="48" height="48" src="https://github.com/user-attachments/assets/dba9dbc1-a770-4a71-baeb-d84c70def743" alt="Email" /></a>
   </p>
 </div>
 
